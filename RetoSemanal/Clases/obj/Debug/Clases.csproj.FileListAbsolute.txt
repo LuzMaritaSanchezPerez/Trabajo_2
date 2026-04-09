@@ -1,0 +1,6 @@
+C:\Users\jhoin\OneDrive\Desktop\Gip\RetoSemanal\Clases\bin\Debug\Clases.dll
+C:\Users\jhoin\OneDrive\Desktop\Gip\RetoSemanal\Clases\bin\Debug\Clases.pdb
+C:\Users\jhoin\OneDrive\Desktop\Gip\RetoSemanal\Clases\obj\Debug\Clases.csproj.AssemblyReference.cache
+C:\Users\jhoin\OneDrive\Desktop\Gip\RetoSemanal\Clases\obj\Debug\Clases.csproj.CoreCompileInputs.cache
+C:\Users\jhoin\OneDrive\Desktop\Gip\RetoSemanal\Clases\obj\Debug\Clases.dll
+C:\Users\jhoin\OneDrive\Desktop\Gip\RetoSemanal\Clases\obj\Debug\Clases.pdb

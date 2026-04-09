@@ -1,0 +1,10 @@
+C:\Users\jhoin\OneDrive\Desktop\Gip\RetoSemanal\RetoSemanal\bin\Debug\RetoSemanal.exe.config
+C:\Users\jhoin\OneDrive\Desktop\Gip\RetoSemanal\RetoSemanal\bin\Debug\RetoSemanal.exe
+C:\Users\jhoin\OneDrive\Desktop\Gip\RetoSemanal\RetoSemanal\bin\Debug\RetoSemanal.pdb
+C:\Users\jhoin\OneDrive\Desktop\Gip\RetoSemanal\RetoSemanal\bin\Debug\Clases.dll
+C:\Users\jhoin\OneDrive\Desktop\Gip\RetoSemanal\RetoSemanal\bin\Debug\Clases.pdb
+C:\Users\jhoin\OneDrive\Desktop\Gip\RetoSemanal\RetoSemanal\obj\Debug\RetoSemanal.csproj.AssemblyReference.cache
+C:\Users\jhoin\OneDrive\Desktop\Gip\RetoSemanal\RetoSemanal\obj\Debug\RetoSemanal.csproj.CoreCompileInputs.cache
+C:\Users\jhoin\OneDrive\Desktop\Gip\RetoSemanal\RetoSemanal\obj\Debug\RetoSema.95305226.Up2Date
+C:\Users\jhoin\OneDrive\Desktop\Gip\RetoSemanal\RetoSemanal\obj\Debug\RetoSemanal.exe
+C:\Users\jhoin\OneDrive\Desktop\Gip\RetoSemanal\RetoSemanal\obj\Debug\RetoSemanal.pdb

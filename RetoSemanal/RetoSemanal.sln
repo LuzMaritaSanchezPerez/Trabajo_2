@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35931.197 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RetoSemanal", "RetoSemanal\RetoSemanal.csproj", "{90756344-62BC-4C4D-85C3-7AEF3FEAEBDD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Clases", "Clases\Clases.csproj", "{A02AF9A2-DB02-4CF5-8E81-5A9B0703F186}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{90756344-62BC-4C4D-85C3-7AEF3FEAEBDD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{90756344-62BC-4C4D-85C3-7AEF3FEAEBDD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{90756344-62BC-4C4D-85C3-7AEF3FEAEBDD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{90756344-62BC-4C4D-85C3-7AEF3FEAEBDD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A02AF9A2-DB02-4CF5-8E81-5A9B0703F186}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A02AF9A2-DB02-4CF5-8E81-5A9B0703F186}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A02AF9A2-DB02-4CF5-8E81-5A9B0703F186}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A02AF9A2-DB02-4CF5-8E81-5A9B0703F186}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {3F0ED9B9-EE55-4648-9794-3090A112CE9A}
+	EndGlobalSection
+EndGlobal
